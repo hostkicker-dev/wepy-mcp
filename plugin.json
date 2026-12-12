@@ -1,0 +1,15 @@
+{
+  "name": "wepy",
+  "displayName": "Wepy",
+  "version": "0.1.0",
+  "description": "Review Wepy audiences, templates, campaigns and reports from the workspaces you choose.",
+  "author": {
+    "name": "Wepy"
+  },
+  "logo": "assets/wepy.png",
+  "suggestedPrompts": [
+    "Which Wepy workspaces have I connected?",
+    "Summarize the saved audiences in my connected workspace.",
+    "Show my recent campaigns and the channels they use."
+  ]
+}

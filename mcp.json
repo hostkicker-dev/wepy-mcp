@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "wepy": {
+      "type": "http",
+      "url": "https://api.wepy.ai/mcp",
+      "auth": {
+        "CLIENT_ID": "43270414-aa2c-411d-9940-6d7fde1799d4",
+        "scopes": [
+          "openid"
+        ]
+      }
+    }
+  }
+}

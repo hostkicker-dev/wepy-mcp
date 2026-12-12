@@ -1,0 +1,12 @@
+{
+  "name": "wepy",
+  "displayName": "Wepy",
+  "version": "0.1.0",
+  "description": "Review Wepy audiences, templates, campaigns and reports from the workspaces you choose.",
+  "author": {
+    "name": "Wepy"
+  },
+  "homepage": "https://www.wepy.ai/",
+  "logo": "assets/wepy.png",
+  "mcpServers": "./mcp.json"
+}

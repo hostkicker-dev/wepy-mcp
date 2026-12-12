@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ai.wepy/wepy",
+  "title": "Wepy",
+  "description": "Read-only workspace context. Requires an approved Wepy account and a compatible client.",
+  "version": "0.1.0",
+  "websiteUrl": "https://www.wepy.ai/mcp",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.wepy.ai/mcp"
+    }
+  ]
+}

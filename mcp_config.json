@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "wepy": {
+      "url": "https://api.wepy.ai/mcp",
+      "oauth": {
+        "clientId": "8917f050-b82f-4edb-ab56-0b1e1d28837d"
+      }
+    }
+  }
+}
