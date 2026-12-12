@@ -26,6 +26,37 @@ configuration. Sign in from a surface using the
 covers the web callback. It requires an approved Wepy account.
 [Static OAuth guide](https://docs.grok.com/build/agents-window/mcp#static-oauth-for-remote-servers)
 
+## Codex CLI
+
+Use Codex CLI 0.177.1 or newer. Add this entry to your Codex configuration,
+then run `codex mcp login wepy --scopes openid`.
+
+```toml
+[mcp_servers.wepy]
+url = "https://api.wepy.ai/mcp"
+scopes = ["openid"]
+
+[mcp_servers.wepy.oauth]
+client_id = "fc5d8c54-3940-4187-b8c1-57be54649b68"
+callback_url = "http://127.0.0.1:8788/callback/L-q204R9-AEO"
+callback_port = 8788
+```
+
+Port 8788 must be available for sign-in.
+[Codex MCP configuration](https://learn.chatgpt.com/docs/config-file/config-reference)
+
+## Gemini CLI
+
+Install the extension with Gemini CLI 0.73.0 or newer. In a Gemini CLI session
+run `/mcp auth wepy`. Port 8787 must be available for sign-in.
+
+```sh
+gemini extensions install https://github.com/hostkicker-dev/wepy-mcp
+```
+
+[Gemini CLI extension installation](https://geminicli.com/docs/extensions/)
+
+
 ## ChatGPT and MCP Registry
 
 Install [Wepy from the ChatGPT directory](https://chatgpt.com/plugins/plugin_asdk_app_6b0447af2b1c8191ae36734a050aa27d)

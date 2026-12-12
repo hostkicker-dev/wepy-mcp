@@ -1,0 +1,18 @@
+{
+  "name": "wepy",
+  "version": "0.1.1",
+  "description": "Review Wepy audiences, templates, campaigns and reports from the workspaces you choose.",
+  "mcpServers": {
+    "wepy": {
+      "httpUrl": "https://api.wepy.ai/mcp",
+      "oauth": {
+        "enabled": true,
+        "clientId": "874192d2-9f0d-4d76-b440-4a09f7d0a02f",
+        "redirectUri": "http://localhost:8787/oauth/callback",
+        "scopes": [
+          "openid"
+        ]
+      }
+    }
+  }
+}
